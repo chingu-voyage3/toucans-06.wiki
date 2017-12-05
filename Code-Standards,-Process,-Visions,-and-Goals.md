@@ -46,4 +46,12 @@ We'll start out with at least the following
 - JavaScript
   + jQuery (if needed)
 
+## Git and GitHub Process
+We will host the site from the `master` branch. All pull requests will be merged into the `staging` branch and once it's determined that the changes are successful, with no additional bugs (through manual testing), the project manager will merge from the `staging` branch to the `master` branch for publication.
 
+Each person's work will be done in their own fork and in a separate branch. Here are some helpful links regarding a similar Git process:
+
+- https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#forking-the-project
+- https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#create-a-branch
+- https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#creating-a-pull-request
+- https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#common-steps
