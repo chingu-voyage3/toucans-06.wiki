@@ -59,3 +59,22 @@ Each person's work will be done in their own fork and in a separate branch. Here
 - https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#create-a-branch
 - https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#creating-a-pull-request
 - https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#common-steps
+
+## Coding Standards
+### HTML
+- Large sections are separated with a comment formatted like this: `<!--SECTION NAME, BUILT BY NAME-->`
+- Small chunks of code within sections are separated with a comment formatted like this: `<!--short name-->`
+- Id names are simple and short. Long id names are formatted like this: `<div id="long-id-name"></div>`
+- Class names are simple and short. Long class names are formatted like this: `<div class="long-class-name"></div>`
+- All styles must be in the CSS file. No inline styles or `<style>` tag in the HTML file.
+- All JS must be in the JS file. No scripts in the HTML file.
+
+### CSS
+- Id selectors are only used for JS. Never use an id selector for CSS styles.
+- Class selectors are used for CSS styles.
+
+### JavaScript
+- Don't Repeat Yourself (DRY) code as often as possible
+- Variable, Function, Class, etc... names should be as semantic as possible.
+  - DON'T DO: `for (let i=...) {};` or `let s=...`
+  - DO: `for (let styleIndex=...){};` or `let styleFinder=...`
