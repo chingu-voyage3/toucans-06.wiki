@@ -7,7 +7,7 @@
  - search field
  - menu navigation
 
-## Stores for Header:
+## User Stories for Header:
 
 - **As a:** end-user **I want to:** be able to see the company name and one-line description in the header **So I can:** better remember the company name and have it easily visible when I need to tell others about the company.
 
