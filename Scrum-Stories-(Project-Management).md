@@ -1,4 +1,4 @@
-## Header area includes:
+# Header Area:
  - company name
  - one-line description
  - contact phone number
