@@ -5,6 +5,8 @@ Create a responsive, pixel perfect, and functionally complete copy of the agency
 Work together, support one another, and learn from one another to finish our project.
 
 ## Schedule
+- [Voyage3 Remote Dev Schedule](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
+
 |            |       |       |       |           |       |       |       | Goal          |
 | ------     | :---: | :---: | :---: | :---:     | :---: | :---: | :---: | ------------- |
 | **Week 1** | 12/6  | 12/7  | 12/8  | 12/9      | 12/10 | 12/11 | 12/12 |               |
