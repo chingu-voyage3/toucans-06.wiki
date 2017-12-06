@@ -2,7 +2,7 @@
 
 Our team goal is to clone the Elevationweb site and help each other learn. Our expectation is that each of us will submit a daily (M-F) standup (initially) and maintain a general understanding and desire to help one another through this process.
 
-# Specific Goal
+## Specific Goal
 Create a responsive, pixel perfect, and functionally complete copy of the agency website front page.
 
 - We'll attempt to copy the design and function of the page to the best of our abilities.
