@@ -4,7 +4,7 @@
 - Our scrum stories can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Scrum-Stories-(Project-Management)) temporarily until we get the project board and issue system up and running.
 
 ## Meetings
-- **Next Meeting:** [12/11/2017]()
+- **Next Meeting:** [12/11/2017](https://github.com/chingu-voyage3/toucans-06/wiki/12.11.2017-Meeting-Agenda-and-Notes)
 - [12/5/2017](https://github.com/chingu-voyage3/toucans-06/wiki/12.5.2017-Meeting-Agenda-and-Notes)
 
 ## Schedule
