@@ -21,22 +21,15 @@ Work together, support one another, and learn from one another to finish our pro
 | **Week 6** | 1/10  | 1/11  | 1/12  | 1/13      | 1/14  | 1/15  | 1/16  |               |
 | **Week 7** | 1/17  | 1/18  | 1/19  | **1/20**  | 1/21  | 1/22  | 1/23  | MVP Due       |
 
-## Process (Work in Progress - WIP)
+## Process
 
 - [Build-to-Learn (B2L) Process](https://medium.com/chingu/voyage-build-2-learn-roadmap-ba4e25dda59e)
 
 ### Standups
-Daily Slack "standups" answering these three questions:
+Daily (M-F) Slack "standups" answering these three questions:
   - What I did today?
   - What I’m working on tomorrow?
   - Is there anything blocking my path? (ex. I need to lear x, I don’t understand y)
-
-**or**
-
-Slack "standups" every three (3) days answering these questions:
-  - What I did in the last 3 days?
-  - What I’m working on in the next 3 days?
-  - Is there anything blocking my path? (ex. I need to lear x, I don’t understand y) 
 
 ### GitHub Issues and Project Board
 We'll start out with at least the following 
