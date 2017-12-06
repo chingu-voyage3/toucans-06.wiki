@@ -1,10 +1,26 @@
 Welcome to the toucans-06 wiki!
 
 ## Our Process
-Our goals, process, vision, and other information can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Code-Standards,-Process,-Visions,-and-Goals).
+- Our goals, process, vision, and other information can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Code-Standards,-Process,-Visions,-and-Goals).
 
-## Scrum
-Our scrum stories can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Scrum-Stories-(Project-Management)) temporarily until we get the project board and issue system up and running.
+- Our scrum stories can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Scrum-Stories-(Project-Management)) temporarily until we get the project board and issue system up and running.
 
 ## Meetings
-- [12/5/2015](https://github.com/chingu-voyage3/toucans-06/wiki/12.5.2017-Meeting-Agenda-and-Notes)
+- **Next Meeting:** [12/11/2017]()
+- [12/5/2017](https://github.com/chingu-voyage3/toucans-06/wiki/12.5.2017-Meeting-Agenda-and-Notes)
+
+## Schedule
+- [Voyage3 Remote Dev Schedule](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
+
+**Minimum Viable Product (MVP) is due by January 20, 2018.**
+
+### Sprint 1 (12/6 - 12/8)
+- **@ALL:** Practice changing README by:
+  - forking main repo on GitHub
+  - cloning the fork to local computer
+  - adding and committing to local fork
+  - pushing the fork to the GitHub forked repo
+  - creating a pull request to the staging branch of the repo
+- **@miraclmoore:** Work on HTML markup for body.
+- **@camper-fcc:** Work on HTML markup for header.
+- **@shalinidc:** Work on HTML markup for footer.
