@@ -1,4 +1,8 @@
-# Overall Goal
+# Overall Goal and Expectations
+
+Our team goal is to clone the Elevationweb site and help each other learn. Our expectation is that each of us will submit a daily (M-F) standup (initially) and maintain a general understanding and desire to help one another through this process.
+
+# Specific Goal
 Create a responsive, pixel perfect, and functionally complete copy of the agency website front page.
 
 - We'll attempt to copy the design and function of the page to the best of our abilities.
@@ -7,19 +11,6 @@ Create a responsive, pixel perfect, and functionally complete copy of the agency
 
 ## Vision
 Work together, support one another, and learn from one another to finish our project.
-
-## Schedule
-- [Voyage3 Remote Dev Schedule](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
-
-|            |       |       |       |           |       |       |       | Goal          |
-| ------     | :---: | :---: | :---: | :---:     | :---: | :---: | :---: | ------------- |
-| **Week 1** | 12/6  | 12/7  | 12/8  | 12/9      | 12/10 | 12/11 | 12/12 |               |
-| **Week 2** | 12/13 | 12/14 | 12/15 | 12/16     | 12/17 | 12/18 | 12/19 |               |
-| **Week 3** | 12/20 | 12/21 | 12/22 | 12/23     | 12/24 | 12/25 | 12/26 |               |
-| **Week 4** | 12/27 | 12/28 | 12/29 | 12/30     | 12/31 | 1/1   | 1/2   |               |
-| **Week 5** | 1/3   | 1/4   | 1/5   | 1/6       | 1/7   | 1/8   | 1/9   |               |
-| **Week 6** | 1/10  | 1/11  | 1/12  | 1/13      | 1/14  | 1/15  | 1/16  |               |
-| **Week 7** | 1/17  | 1/18  | 1/19  | **1/20**  | 1/21  | 1/22  | 1/23  | MVP Due       |
 
 ## Process
 
