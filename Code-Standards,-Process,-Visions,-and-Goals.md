@@ -23,7 +23,7 @@ Daily (M-F) Slack "standups" answering these three questions:
   - Is there anything blocking my path? (ex. I need to lear x, I don’t understand y)
 
 ### GitHub Issues and Project Board
-We'll start out with at least the following 
+We will log issues in GitHub to assign tasks and discuss issues. We'll use GitHub Projects to keep track of the overall project.
 
 ## Our Stack
 - HTML5
