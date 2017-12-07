@@ -62,3 +62,6 @@ Each person's work will be done in their own fork and in a separate branch. Here
 - Variable, Function, Class, etc... names should be as semantic as possible.
   - DON'T DO: `for (let i=...) {};` or `let s=...`
   - DO: `for (let styleIndex=...){};` or `let styleFinder=...`
+
+## Design Specs
+- [Main Sections](https://github.com/chingu-voyage3/toucans-06/wiki/Main-Sections) of the site.
