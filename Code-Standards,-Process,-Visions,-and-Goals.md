@@ -20,7 +20,7 @@ Work together, support one another, and learn from one another to finish our pro
 Daily (M-F) Slack "standups" answering these three questions:
   - What I did today?
   - What I’m working on tomorrow?
-  - Is there anything blocking my path? (ex. I need to lear x, I don’t understand y)
+  - Is there anything blocking my path? (ex. I need to learn x, I don’t understand y)
 
 ### GitHub Issues and Project Board
 We will log issues in GitHub to assign tasks and discuss issues. We'll use GitHub Projects to keep track of the overall project.
