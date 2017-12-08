@@ -1,0 +1,1 @@
+![Mobile View](https://framapic.org/PWiyzgr7iIka/9GKp5Ulnrfuz.png)
