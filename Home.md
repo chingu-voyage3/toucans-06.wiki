@@ -8,6 +8,7 @@
 - [Tablet View](https://github.com/chingu-voyage3/toucans-06/wiki/Tablet-View-Screenshot)
 - [Laptop and Larger Screen View](https://github.com/chingu-voyage3/toucans-06/wiki/Laptop-View-Screenshot)
 - [Main Sections Highlighted](https://github.com/chingu-voyage3/toucans-06/wiki/Main-Sections)
+- [Header Sections](https://github.com/chingu-voyage3/toucans-06/wiki/Header-Sections)
 
 ## Meetings
 - **Next Meeting:** [12/11/2017 @ 9pm EST](https://github.com/chingu-voyage3/toucans-06/wiki/12.11.2017-Meeting-Agenda-and-Notes)
