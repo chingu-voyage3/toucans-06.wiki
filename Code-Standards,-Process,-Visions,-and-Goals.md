@@ -44,7 +44,33 @@ Each person's work will be done in their own fork and in a separate branch. Here
 - https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#creating-a-pull-request
 - https://github.com/freeCodeCamp/freeCodeCamp/blob/staging/CONTRIBUTING.md#common-steps
 
+### Specific Contribution/Merge Process
+1) We only merge into the `staging` branch. When all of us agree that `staging` is stable and bug-free, we'll merge the `staging` branch into the `master` branch.
+
+2) Only **@Cmoore** and **@Camper** will accept pull requests and merge into `staging` or `master`.
+
+3) All changes will be done in a feature branch in the contributor's private fork of the project.
+
+4) The contributor will then create a pull request from the private fork into the `staging` branch of the main repo.
+
+5) The contributor will fix any merge conflicts that may come up while the pull request is waiting to be approved.
+
+6) Two team members must review the code in order for the pull request to be accepted.
+
+7) **@Cmoore** or **@Camper** will accept the pull request and it will be merged into the `staging` branch when the pull request:
+   - meets the requirements above
+   - satisfies the [coding standards](https://github.com/chingu-voyage3/toucans-06/wiki/Code-Standards,-Process,-Visions,-and-Goals#coding-standards)
+   - shows that all merge conflicts have been resolved
+   - has been reviewed and approved by at least two team members
+
+8) A pull request cannot be accepted and/or reviewed by the same person that created the pull request. So, for example, **@Camper**'s pull requests must follow this process, be reviewed by two other team members, and be accepted by **@Cmoore** when the pull request is ready.
+
 ## Coding Standards
+### General
+- The core purpose of the project is to clone the site from the screenshots and not to copy/paste code from the original site. Copy/pasted code will not be accepted for merging into the `staging` branch.
+
+- We will use the original graphics, videos, and text where possible. *(If we have time and energy, we'll replace those with our own. We'll also add a header or overaly to the site when it's finished to let site visitors know that they're on a cloned site that's part of a learning project and not something malicious.)*
+
 ### HTML
 - Large sections are separated with a comment formatted like this: `<!--SECTION NAME, BUILT BY NAME-->`
 - Small chunks of code within sections are separated with a comment formatted like this: `<!--short name-->`
