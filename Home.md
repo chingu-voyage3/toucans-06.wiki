@@ -19,7 +19,7 @@
 
 **Minimum Viable Product (MVP) is due by January 20, 2018.**
 
-### Sprint 1 (12/11 - 12/17)
+### Sprint 2 (12/11 - 12/17)
 - **@miraclmoore:** Work on HTML/CSS for sections 1 and 2 of main.
 - **@camper-fcc:** Work on HTML/CSS for header.
 - **@shalinidc:** Work on HTML/CSS for footer.
