@@ -55,7 +55,7 @@ Each person's work will be done in their own fork and in a separate branch. Here
 
 5) The contributor will fix any merge conflicts that may come up while the pull request is waiting to be approved.
 
-6) Two team members must review the code in order for the pull request to be accepted.
+6) Two team members must review and accept the code in order for the pull request to be accepted.
 
 7) **@Cmoore** or **@Camper** will accept the pull request and it will be merged into the `staging` branch when the pull request:
    - meets the requirements above
