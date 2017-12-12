@@ -90,4 +90,8 @@ Each person's work will be done in their own fork and in a separate branch. Here
   - DO: `for (let styleIndex=...){};` or `let styleFinder=...`
 
 ## Design Specs
-- [Main Sections](https://github.com/chingu-voyage3/toucans-06/wiki/Main-Sections) of the site.
+- [Mobile Phone View](https://github.com/chingu-voyage3/toucans-06/wiki/Mobile-View-Screenshot)
+- [Tablet View](https://github.com/chingu-voyage3/toucans-06/wiki/Tablet-View-Screenshot)
+- [Laptop and Larger Screen View](https://github.com/chingu-voyage3/toucans-06/wiki/Laptop-View-Screenshot)
+- [Main Sections Highlighted](https://github.com/chingu-voyage3/toucans-06/wiki/Main-Sections)
+- [Header Sections](https://github.com/chingu-voyage3/toucans-06/wiki/Header-Sections)
