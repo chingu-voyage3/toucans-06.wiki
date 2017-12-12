@@ -11,7 +11,7 @@
 - [Header Sections](https://github.com/chingu-voyage3/toucans-06/wiki/Header-Sections)
 
 ## Meetings
-- **Next Meeting:** [12/11/2017 @ 9pm EST](https://github.com/chingu-voyage3/toucans-06/wiki/12.11.2017-Meeting-Agenda-and-Notes)
+- [12/11/2017 @ 9pm EST](https://github.com/chingu-voyage3/toucans-06/wiki/12.11.2017-Meeting-Agenda-and-Notes)
 - [12/5/2017 @ 9pm EST](https://github.com/chingu-voyage3/toucans-06/wiki/12.5.2017-Meeting-Agenda-and-Notes)
 
 ## Schedule
@@ -19,13 +19,8 @@
 
 **Minimum Viable Product (MVP) is due by January 20, 2018.**
 
-### Sprint 1 (12/6 - 12/8)
-- **@ALL:** Practice changing README by:
-  - forking main repo on GitHub
-  - cloning the fork to local computer
-  - adding and committing to local fork
-  - pushing the fork to the GitHub forked repo
-  - creating a pull request to the staging branch of the repo
-- **@miraclmoore:** Work on HTML markup for body.
-- **@camper-fcc:** Work on HTML markup for header.
-- **@shalinidc:** Work on HTML markup for footer.
+### Sprint 1 (12/11 - 12/17)
+- **@miraclmoore:** Work on HTML/CSS for sections 1 and 2 of main.
+- **@camper-fcc:** Work on HTML/CSS for header.
+- **@shalinidc:** Work on HTML/CSS for footer.
+- **@Willa:** Work on HTML/CSS for Banner section of header.
