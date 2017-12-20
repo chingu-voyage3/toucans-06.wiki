@@ -1,8 +1,6 @@
 ## Our Process
 - Our goals, process, vision, and other information can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Code-Standards,-Process,-Visions,-and-Goals).
 
-- Our scrum stories can be found [here](https://github.com/chingu-voyage3/toucans-06/wiki/Scrum-Stories-(Project-Management)) temporarily until we get the project board and issue system up and running.
-
 ## Design Specs
 - [Mobile Phone View](https://github.com/chingu-voyage3/toucans-06/wiki/Mobile-View-Screenshot)
 - [Tablet View](https://github.com/chingu-voyage3/toucans-06/wiki/Tablet-View-Screenshot)
