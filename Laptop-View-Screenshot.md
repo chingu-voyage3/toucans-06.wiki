@@ -1,1 +1,1 @@
-![Laptop View](https://framapic.org/t1WpKodWGhDv/zBKXo5wsf2Hr.png)
+![Laptop View](https://lut.im/mEz6XNEhmI/77sN9l8AEl8e437m)
