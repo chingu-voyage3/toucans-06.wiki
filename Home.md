@@ -16,9 +16,3 @@
 - [Voyage3 Remote Dev Schedule](https://medium.com/chingu/the-voyage-3-remote-developer-project-process-2eda5aea2d51)
 
 **Minimum Viable Product (MVP) is due by January 20, 2018.**
-
-### Sprint 2 (12/11 - 12/17)
-- **@miraclmoore:** Work on HTML/CSS for sections 1 and 2 of main.
-- **@camper-fcc:** Work on HTML/CSS for header.
-- **@shalinidc:** Work on HTML/CSS for footer.
-- **@Willa:** Work on HTML/CSS for Banner section of header.
